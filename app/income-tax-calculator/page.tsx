@@ -3,15 +3,15 @@ import IncomeTaxArticle from "@/app/components/incometaxArticle";
 import IncomeTaxCalculator from "@/app/components/incomeTaxCalc";
 
 export const metadata: Metadata = {
-  title: "Income Tax Calculator 2025 – Free US Federal Tax Calculator",
+  title: "Income Tax Calculator 2026 – Free US Federal Tax Calculator",
   description:
-    "Use our free US income tax calculator to estimate federal income tax, FICA taxes, and take-home pay for 2025. Fast, accurate, and easy to use.",
+    "Use our free US income tax calculator to estimate federal income tax, FICA taxes, and take-home pay for 2026. Fast, accurate, and easy to use.",
   keywords: [
     "tax calculator",
     "income tax calculator",
     "us income tax calculator",
     "federal tax calculator",
-    "2025 tax calculator",
+    "2026 tax calculator",
     "take home pay calculator",
     "fica tax calculator",
   ],
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: "https://uspaycheck.com/income-tax-calculator",
   },
   openGraph: {
-    title: "Income Tax Calculator 2025 – Estimate US Federal Taxes",
+    title: "Income Tax Calculator 2026 – Estimate US Federal Taxes",
     description:
       "Calculate your US federal income tax and take-home pay instantly using our free income tax calculator.",
     url: "https://uspaycheck.com/income-tax-calculator",
